@@ -112,3 +112,5 @@
 ![](http://m.qpic.cn/psc?/fef49446-40e0-48c4-adcc-654c5015022c/U9VSE8DftkGCrX.UXUSpm5o0.bkcC1mW7T9zt63C29mRjr7GKrdrc8rpFibNWPXkHrIXyMGyeCuv1s7E4OlxBd24JRfkVDJ1F*sQ*HnEqJI!/b&bo=bgLKAW4CygEDGTw!&rf=viewer_4)
 
 ![](http://m.qpic.cn/psc?/fef49446-40e0-48c4-adcc-654c5015022c/U9VSE8DftkGCrX.UXUSpm7on8ZF0tgCYg3WwiVEoii1*Y2jaaEXRjc8QHNKt8W44TgTbqjCzuhRC3TnRANetbvPDqRelN4jd4zboCeycstI!/b&bo=dQLNAXUCzQEDGTw!&rf=viewer_4)
+
+![Training Logs](http://m.qpic.cn/psc?/fef49446-40e0-48c4-adcc-654c5015022c/90yfO.8bOadXEE4MiHsPnxpkKUnmotr5uGbfH1rWlXe0.BSzMhE3HE0xntl3OMaVu6a32DqZi6wOijRIAHwQiw!!/b&bo=iQSOA4kEjgMDCSw!&rf=viewer_4)
